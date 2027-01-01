@@ -41,7 +41,7 @@ jobs:
 
       - name: Run ESLint
         id: eslint
-        run: npx eslint src/ test/ --format @microsoft/eslint-formatter-sarif --output-file eslint-results.sarif
+        run: npx eslint src/ test/ --format ./node_modules/eslint-sarif-next/dist/index.js --output-file eslint-results.sarif
         continue-on-error: true
 
       - name: Upload ESLint results to GitHub
